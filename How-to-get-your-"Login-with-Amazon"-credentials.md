@@ -12,7 +12,7 @@ Go to the `Web Settings` of the new security profile:
 
 ![](https://raw.githubusercontent.com/marcy-terui/serverless-alexa-skills/master/images/security_profile_menu.png)
 
-`Allowed Origins` can be empty. Enter `http://localhost:9090/cb` in` Allowed Return URLs`. This port number can be changed with `serverless.yml`, so if you want to change this, please do so:
+`Allowed Origins` can be empty. Enter `http://127.0.0.1:9090/cb` in` Allowed Return URLs`. This port number can be changed with `serverless.yml`, so if you want to change this, please do so:
 
 ![](https://raw.githubusercontent.com/marcy-terui/serverless-alexa-skills/master/images/web_setting.png)
 
